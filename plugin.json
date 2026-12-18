@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-personal-stylist",
-  "homepage": "https://github.com/vbc-official/ai-personal-stylist",
+  "homepage": "https://github.com/vbc-official",
   "description": "Analyze body proportions, seasonal color palettes, and personal aesthetics to curate signature style guides. Tư vấn định hình phong cách cá nhân theo dáng người, tông màu da và mục tiêu hình ảnh. Target: Professionals, Everyday Users / Cá nhân, Doanh nhân.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
