@@ -55,6 +55,14 @@ Copy `skills/ai-personal-stylist/` into `~/.gemini/config/skills/`, `~/.claude/s
 - *"Phân tích bảng màu theo tông da (12-Season Color Analysis): Khi cần xác định sắc độ da (Warm/Cool undertone), độ tương phản (Contrast) và các màu trang phục giúp gương mặt tươi sáng nhất"*
 - *"Tư vấn tôn dáng & Cân bằng tỷ lệ (Silhouette & Proportion Balancing): Khi người dùng muốn biết kiểu cổ áo, độ dài váy/quần, phom dáng nào phù hợp với tỷ lệ vai - eo - hông và chiều cao của mình"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Analyze body proportions, seasonal color palettes, and personal aesthetics to curate signature style guides
+- **Target Audience:** Professionals, Everyday Users
+- **Operating Manual:** See [skills/ai-personal-stylist/SKILL.md](./skills/ai-personal-stylist/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-personal-stylist to analyze body proportions, seasonal color palettes, and personal aesthetics to curate signature style guides."*
+
 ---
 
 ## License / Giấy phép

@@ -1,7 +1,7 @@
 ---
 name: ai-personal-stylist
 description: >-
-  Use when applying AI Personal Stylist: Analyze body proportions, seasonal color palettes, and personal aesthetics to curate signature style guides. | Tư vấn định hình phong cách cá nhân theo dáng người, tông màu da và mục tiêu hình ảnh.
+  Use when you need to analyze body proportions, seasonal color palettes, and personal aesthetics to curate signature style guides | Kích hoạt khi cần tư vấn định hình phong cách cá nhân theo dáng người, tông màu da và mục tiêu hình ảnh.
 ---
 
 # AI Personal Stylist

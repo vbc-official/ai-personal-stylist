@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-personal-stylist",
   "homepage": "https://github.com/vbc-official",
-  "description": "Analyze body proportions, seasonal color palettes, and personal aesthetics to curate signature style guides. Tư vấn định hình phong cách cá nhân theo dáng người, tông màu da và mục tiêu hình ảnh. Target: Professionals, Everyday Users / Cá nhân, Doanh nhân.",
+  "description": "Analyze body proportions, seasonal color palettes, and personal aesthetics to curate signature | Tư vấn định hình phong cách cá nhân theo dáng người, tông màu da và mục tiêu hình ảnh",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Định hình phong cách cá nhân (Personal Style Discovery): Khi người dùng muốn xây dựng hình ảnh chuyên nghiệp, tinh tế hoặc làm mới diện mạo theo giai đoạn cuộc sống mới",
